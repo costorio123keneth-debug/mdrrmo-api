@@ -6,7 +6,7 @@ declare(strict_types=1);
  * POST /api/incidents/create.php
  */
 
-header('Access-Control-Allow-Origin: https://mdrrmo-emergency-uyf0.hatchable.site');
+header('Access-Control-Allow-Origin: https://mdrrmo-constituents-m9yn.hatchable.site');
 header('Access-Control-Allow-Methods: POST, OPTIONS');
 header('Access-Control-Allow-Headers: Content-Type, Authorization');
 header('Access-Control-Max-Age: 86400');
