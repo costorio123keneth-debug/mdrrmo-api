@@ -1,8 +1,0 @@
-{
-"type": "FeatureCollection",
-"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
-"features": [
-{ "type": "Feature", "properties": { "id": "way\/1489995990", "@id": "way\/1489995990", "amenity": "fire_station", "building": "yes", "name": "San Francisco Municipal Fire Station", "@geometry": "center", "addr_city": "San Francisco", "addr_distr": "Central", "addr_provi": "Southern Leyte", "operator": "Bureau of Fire Protection", "operator_w": "Q17027200" }, "geometry": { "type": "Point", "coordinates": [ 125.1557413, 10.0574055 ] } },
-{ "type": "Feature", "properties": { "id": "node\/9989649138", "@id": "node\/9989649138", "amenity": "fire_station", "building": null, "name": "San Francisco Fire Station", "@geometry": null, "addr_city": null, "addr_distr": null, "addr_provi": null, "operator": null, "operator_w": null }, "geometry": { "type": "Point", "coordinates": [ 125.1557394, 10.0574099 ] } }
-]
-}
